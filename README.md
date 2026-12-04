@@ -82,10 +82,4 @@
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-github-activity-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/title-github-activity-light.svg"/><img src="assets/title-github-activity-dark.svg" width="100%" alt="04 GitHub activity"/></picture>
-
-<img src="https://raw.githubusercontent.com/HarshKhokhariya-2003/HarshKhokhariya-2003/output/activity.svg" width="100%" alt="GitHub activity: contributions, commits, streaks, repositories, daily activity for the last 30 days and languages used."/>
-
-<br/>
-
 <p align="center"><sub>Thanks for stopping by ✦ Built with care by Harsh Khokhariya</sub></p>
