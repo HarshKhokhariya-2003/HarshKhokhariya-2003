@@ -84,10 +84,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-github-activity-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/title-github-activity-light.svg"/><img src="assets/title-github-activity-dark.svg" width="100%" alt="04 GitHub activity"/></picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshKhokhariya-2003&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshKhokhariya-2003&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top languages"/>
-</p>
+<img src="https://raw.githubusercontent.com/HarshKhokhariya-2003/HarshKhokhariya-2003/output/activity.svg" width="100%" alt="GitHub activity: contributions, commits, streaks, repositories, daily activity for the last 30 days and languages used."/>
 
 <br/>
 

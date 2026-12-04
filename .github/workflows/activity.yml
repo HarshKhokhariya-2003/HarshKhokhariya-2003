@@ -1,0 +1,28 @@
+name: Generate activity card
+on:
+  schedule: [{ cron: "0 */6 * * *" }]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/generate_activity.py", ".github/workflows/activity.yml"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate activity.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_activity.py "${{ github.repository_owner }}" /tmp/activity.svg
+      - name: Publish to output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rf . >/dev/null 2>&1 || true
+          cp /tmp/activity.svg activity.svg
+          git add activity.svg
+          git commit -m "Update activity card"
+          git push --force origin output
